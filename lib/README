@@ -1,0 +1,6 @@
+; PlatformIO Library Dependencies
+; Each line below should contain packageID@version specification
+; Examples:
+;   https://github.com/user/repo.git
+;   bblanchon/ArduinoJson@^6.19.4
+;   adafruit/Adafruit NeoPixel@^1.10.6
